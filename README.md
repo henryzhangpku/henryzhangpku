@@ -101,35 +101,28 @@ positioned. Results after costs are published as they came out.
 
 ---
 
-### Three short books on options
+### Two books on trading
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/henryzhangpku/art-of-options-war"><img src="https://raw.githubusercontent.com/henryzhangpku/art-of-options-war/main/cover.jpg" alt="The Art of Options War" width="160"></a>
 <br><br>
 <b><a href="https://github.com/henryzhangpku/art-of-options-war">The Art of Options War</a></b> · 期权兵法
 <br>
-Sun Tzu's thirteen chapters, read against one trade: the defined-risk credit spread.
+Sun Tzu's thirteen chapters, read from both ends of one defined-risk options ticket: the credit-spread seller and the option buyer. The second edition absorbs <i>The Options Underwriter</i> and <i>The Counted Trade</i>.
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/henryzhangpku/options-underwriter"><img src="https://raw.githubusercontent.com/henryzhangpku/options-underwriter/main/cover.jpg" alt="The Options Underwriter" width="160"></a>
+<td width="50%" valign="top">
+<a href="https://github.com/henryzhangpku/tao-of-trading"><img src="https://raw.githubusercontent.com/henryzhangpku/tao-of-trading/main/cover.jpg" alt="Slow Is Fast: The Tao of Trading" width="160"></a>
 <br><br>
-<b><a href="https://github.com/henryzhangpku/options-underwriter">The Options Underwriter</a></b> · 期权承保
+<b><a href="https://github.com/henryzhangpku/tao-of-trading">Slow Is Fast: The Tao of Trading</a></b> · 慢就是快：交易道德经
 <br>
-The same trade, run as an insurance company: policy, price, reserves, claims, catastrophe.
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/henryzhangpku/the-counted-trade"><img src="https://raw.githubusercontent.com/henryzhangpku/the-counted-trade/main/cover.jpg" alt="The Counted Trade" width="160"></a>
-<br><br>
-<b><a href="https://github.com/henryzhangpku/the-counted-trade">The Counted Trade</a></b> · 算而后战
-<br>
-The buyer's book: the Thirty-Six Stratagems, read for the buyer of asymmetric options.
+Laozi's eighty-one chapters, read for the active and AI trader: one verse, one lesson, one story. Complete.
 </td>
 </tr>
 </table>
 
-All three bilingual and free to read. No forecasts, no signals, no performance claims.
+Both bilingual (English and Chinese) and free to read, on GitHub and in the [Henry Zhang Books app](https://apps.apple.com/app/id6792229566). No forecasts, no signals, no performance claims.
 
 ---
 
