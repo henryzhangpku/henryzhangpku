@@ -39,6 +39,8 @@ Work in progress, registered on OSF before any outcome is scored:
 - [Frozen Forward Rule: Options Flow in Spot Crypto ETFs and the Two-Week Ether Return](https://osf.io/kbfma) (frozen forward rule)
 - [When Not to Price an IPO: A Frozen Model's Pre-Stated Band for Anthropic's First Close](https://osf.io/hb7e4) (forward test plan)
 
+**Service:** Programme committee (reviewer), [AAAI-27 Workshop on Foundation Models and Generative AI for Finance (FinFM)](https://finfm.finhorizons.org/)
+
 ### Autonomous Quant Researcher
 
 An LLM proposes trading hypotheses; trusted code decides whether they are true.
