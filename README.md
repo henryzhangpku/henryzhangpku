@@ -108,23 +108,23 @@ positioned. Results after costs are published as they came out.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/henryzhangpku/art-of-options-war"><img src="https://raw.githubusercontent.com/henryzhangpku/art-of-options-war/main/cover.jpg" alt="The Art of Options War" width="160"></a>
+<a href="https://www.officialhenryzhang.com/books/art-of-options-war"><img src="https://pub-aa4f5218b3ce4b3abd876680f0ff5545.r2.dev/books/art-of-options-war/cover.jpg" alt="The Art of Options War" width="160"></a>
 <br><br>
-<b><a href="https://github.com/henryzhangpku/art-of-options-war">The Art of Options War</a></b> · 期权兵法
+<b><a href="https://www.officialhenryzhang.com/books/art-of-options-war">The Art of Options War</a></b> · 期权兵法
 <br>
 Sun Tzu's thirteen chapters, read from both ends of one defined-risk options ticket: the credit-spread seller and the option buyer. The second edition absorbs <i>The Options Underwriter</i> and <i>The Counted Trade</i>.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/henryzhangpku/tao-of-trading"><img src="https://raw.githubusercontent.com/henryzhangpku/tao-of-trading/main/cover.jpg" alt="Slow Is Fast: The Tao of Trading" width="160"></a>
+<a href="https://www.officialhenryzhang.com/books/tao-of-trading"><img src="https://pub-aa4f5218b3ce4b3abd876680f0ff5545.r2.dev/books/tao-of-trading/cover.jpg" alt="Slow Is Fast: The Tao of Trading" width="160"></a>
 <br><br>
-<b><a href="https://github.com/henryzhangpku/tao-of-trading">Slow Is Fast: The Tao of Trading</a></b> · 慢就是快：交易道德经
+<b><a href="https://www.officialhenryzhang.com/books/tao-of-trading">Slow Is Fast: The Tao of Trading</a></b> · 慢就是快：交易道德经
 <br>
 Laozi's eighty-one chapters, read for the active and AI trader: one verse, one lesson, one story. Complete.
 </td>
 </tr>
 </table>
 
-Both bilingual (English and Chinese) and free to read, on GitHub and in the [Henry Zhang Books app](https://apps.apple.com/app/id6792229566). No forecasts, no signals, no performance claims.
+Both bilingual (English and Chinese) and free to read in the [Henry Zhang Books app](https://apps.apple.com/app/id6792229566). No forecasts, no signals, no performance claims.
 
 ---
 
