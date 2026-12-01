@@ -5,7 +5,8 @@ what should exist, and what should never ship, is the job.
 
 Fifteen years building the production systems behind systematic investing — data platforms,
 research platforms, and live trading pipelines. Eight years at **BlackRock**, then **PIMCO**
-and **TCW**.
+and **TCW**. Now Director of Trading and Markets at **Innovent Capital Group**, building the
+firm's AI-native trading platform, and founder of [**QuantSignals**](https://quantsignals.xyz).
 
 Three times over, the same problem: closing the gap between quant research and production,
 so researchers can ship models without an engineering bottleneck in the way.
@@ -150,8 +151,10 @@ Everything else is on [the repositories tab](https://github.com/henryzhangpku?ta
 
 | | |
 |---|---|
-| **TCW** | Lead Quantitative Engineer, VP — research platform (2025 – 2026) |
-| **PIMCO** | Quantitative Developer / Architect, VP — systematic futures & FX trading |
+| **Innovent Capital Group** | Director of Trading and Markets — AI-native trading platform (Dec 2026 – present) |
+| **QuantSignals** | Founder — AI market research, trading signals and the FST trading agent (Mar 2025 – present) |
+| **TCW** | Lead Quantitative Engineer, VP — Systematic Insurance Solutions platform (Jun 2025 – Nov 2026) |
+| **PIMCO** | Quantitative Developer / Architect, VP — systematic futures & FX trading (Mar 2023 – Feb 2025) |
 | **BlackRock** | Quantitative Developer, VP — systematic equity signals, 8 years |
 | **Morgan Stanley** | Commodities Developer — trading systems, Shanghai / Singapore |
 
