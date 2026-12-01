@@ -4,8 +4,8 @@ I build trading platforms and then I run them. The engineering is the easy half;
 what should exist, and what should never ship, is the job.
 
 Fifteen years building the production systems behind systematic investing — data platforms,
-research platforms, and live trading pipelines. Eight years at **BlackRock**, then **PIMCO**,
-and currently at a global asset manager in Los Angeles.
+research platforms, and live trading pipelines. Eight years at **BlackRock**, then **PIMCO**
+and **TCW**.
 
 Three times over, the same problem: closing the gap between quant research and production,
 so researchers can ship models without an engineering bottleneck in the way.
@@ -150,7 +150,7 @@ Everything else is on [the repositories tab](https://github.com/henryzhangpku?ta
 
 | | |
 |---|---|
-| **Global asset manager** | Lead Quantitative Engineer, VP — research platform (2025 – present) |
+| **TCW** | Lead Quantitative Engineer, VP — research platform (2025 – 2026) |
 | **PIMCO** | Quantitative Developer / Architect, VP — systematic futures & FX trading |
 | **BlackRock** | Quantitative Developer, VP — systematic equity signals, 8 years |
 | **Morgan Stanley** | Commodities Developer — trading systems, Shanghai / Singapore |
