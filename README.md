@@ -31,8 +31,10 @@ November and December 2026, Henry Zhang, Independent Researcher. Each one pre-re
   The shared premises behind popular drawn indicators (Fibonacci levels, regression channels, ribbons, squeezes), each tested with one frozen rule: none is supported, and every one did worse than being long in validation.
 - **[The Zero-Days-to-Expiry Put-Credit Premium from Traded Option Bars: Real, Mostly Not Drift, and Priced by First-Day Shocks](https://ssrn.com/abstract=7687498)** · [SSRN](https://ssrn.com/abstract=7687498)
   Priced from traded option bars, the 0DTE SPY put-spread premium is real and mostly not market drift, but it misses the pre-registered bar because its losses come on the first day of shocks nobody forecasts.
-- **[Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319)** · [arXiv:2612.02319](https://arxiv.org/abs/2612.02319) · [frozen forward rule](https://osf.io/kbfma)
+- **[Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319)** · [arXiv:2612.02319](https://arxiv.org/abs/2612.02319) · [SSRN](https://ssrn.com/abstract=7758278) · [frozen forward rule](https://osf.io/kbfma)
   Friday options flow in spot bitcoin and ether ETFs does not predict the weekend move; one contrarian lead on the two-week ether return is frozen as a rule and judged once, about two years out.
+- **[When Not to Price an IPO: A Gated Conformal Band for the First Close, a Reference That Still Stands, and One Pre-Registered Forward Case](https://ssrn.com/abstract=7732761)** · [SSRN](https://ssrn.com/abstract=7732761) · [forward plan](https://osf.io/hb7e4)
+  On 428 US listings the plain reference (offer price plus a constant band) beats the model, and a gate refuses when the record is thin; in the one forward case, Anthropic's first close of $97.17 landed inside the band published before the open.
 
 Work in progress, registered on OSF before any outcome is scored:
 
@@ -40,7 +42,6 @@ Work in progress, registered on OSF before any outcome is scored:
 - [A Pre-Registered Forward Test of an LLM News Reader in Event Contracts](https://osf.io/qu983) (pre-registration)
 - [Can an LLM Turn Published Trading Rules into Faithful Code?](https://osf.io/68mte) (pre-registration)
 - [Frozen Forward Rule: Options Flow in Spot Crypto ETFs and the Two-Week Ether Return](https://osf.io/kbfma) (frozen forward rule)
-- [When Not to Price an IPO: A Frozen Model's Pre-Stated Band for Anthropic's First Close](https://osf.io/hb7e4) (forward test plan)
 
 **Service:** Programme committee (reviewer), [AAAI-27 Workshop on Foundation Models and Generative AI for Finance (FinFM)](https://finfm.finhorizons.org/)
 
