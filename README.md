@@ -19,12 +19,6 @@ research that is allowed to say "no edge" before money finds out.
 [research2prod](https://github.com/henryzhangpku/research2prod) (shipping it: research code that is already production code) ·
 [mft-engine](https://henryzhangpku.github.io/mft-engine/) (running it: one Rust code path for backtest and live)
 
-### Featured: Awesome Rattle Finance
-
-Eight open-source browser labs for exploring drawdown, portfolio risk, valuation, and market simulation. The examples are educational and use WebAssembly, with no signup or API key.
-
-[Explore the labs](https://henryzhangpku.github.io/awesome-rattle-finance/) · [View source](https://github.com/henryzhangpku/awesome-rattle-finance)
-
 ### Papers
 
 November and December 2026, Henry Zhang, Independent Researcher. Each one pre-registered, with the code public.
@@ -148,6 +142,7 @@ For reference, the same discipline outside Python, each with a live page: [tickf
 
 | | |
 |---|---|
+| **[Awesome Rattle Finance](https://github.com/henryzhangpku/awesome-rattle-finance)** | Eight open-source browser labs for drawdown, portfolio risk, valuation, and market simulation. [Explore the labs](https://henryzhangpku.github.io/awesome-rattle-finance/) |
 | **[autonomous-quant-researcher](https://github.com/henryzhangpku/autonomous-quant-researcher)** | An LLM proposes trading hypotheses, trusted code decides — staged holdouts, gate sets, and a hash-chained ledger of every refutation. Paper: [arXiv:2611.06607](https://arxiv.org/abs/2611.06607), [SSRN](https://ssrn.com/abstract=7682019) |
 | **[research2prod](https://github.com/henryzhangpku/research2prod)** | Write the signal once; it is already production code — the guided bridge from quant research to a scheduled, audited job |
 | **[mft-engine](https://github.com/henryzhangpku/mft-engine)** | Mid-frequency trading in Rust: Kalshi probability ladders and classifier-scored posts as signals, code as the gate, one code path for backtest and live paper, an experiment ledger |
