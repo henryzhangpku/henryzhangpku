@@ -19,6 +19,12 @@ research that is allowed to say "no edge" before money finds out.
 [research2prod](https://github.com/henryzhangpku/research2prod) (shipping it: research code that is already production code) ·
 [mft-engine](https://henryzhangpku.github.io/mft-engine/) (running it: one Rust code path for backtest and live)
 
+### Featured: Awesome Rattle Finance
+
+Eight open-source browser labs for exploring drawdown, portfolio risk, valuation, and market simulation. The examples are educational and use WebAssembly, with no signup or API key.
+
+[Explore the labs](https://henryzhangpku.github.io/awesome-rattle-finance/) · [View source](https://github.com/henryzhangpku/awesome-rattle-finance)
+
 ### Papers
 
 November and December 2026, Henry Zhang, Independent Researcher. Each one pre-registered, with the code public.
@@ -133,8 +139,6 @@ Both bilingual (English and Chinese) and free to read in the [Henry Zhang Books 
 ---
 
 ### Other languages
-
-**[Awesome Rattle Finance](https://henryzhangpku.github.io/awesome-rattle-finance/)** — eight free browser labs with [source code](https://github.com/henryzhangpku/awesome-rattle-finance). Try two paths that both return 5% and see why one of them costs you a 20% drawdown. No signup or API key.
 
 For reference, the same discipline outside Python, each with a live page: [tickforge](https://henryzhangpku.github.io/tickforge/) (C++20 tick store and parameter sweeps) · [java-bidder](https://henryzhangpku.github.io/java-bidder/) (Java 21, hard-deadline bidder) · [rails-nl-screen](https://henryzhangpku.github.io/rails-nl-screen/) (Rails 8 plain-English screen).
 
